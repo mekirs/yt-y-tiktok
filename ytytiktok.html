@@ -2,22 +2,17 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="UTF-8" />
 <title>Overlay TikTok Mekirs</title>
 
 <style>
-* {
-    box-sizing: border-box;
-}
-
 html, body {
     margin: 0;
     padding: 0;
     width: 480px;
     height: 852px;
+    background: transparent;
     overflow: hidden;
-    background: transparent !important;
 }
 
 .canvas {
@@ -30,9 +25,8 @@ html, body {
 
 iframe {
     position: absolute;
-    border: 0;
+    border: none;
     background: transparent;
-    color-scheme: light;
 }
 
 /* CHAT TIKTOK */
@@ -74,7 +68,7 @@ iframe {
     transform: scale(0.85);
 }
 
-/* ALERTAS CHOLOTUBBIE */
+/* ALERTAS */
 .alertas {
     top: 400px;
     left: 50%;
@@ -84,7 +78,17 @@ iframe {
     z-index: 5;
 }
 
-/* STREAMLABS ALERT BOX */
+/* CARTEL */
+.cartel {
+    top: 920px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 800px;
+    height: 300px;
+    z-index: 10;
+}
+
+/* YOUTUBE EVENTS */
 .yt-events {
     top: 400px;
     left: 50%;
@@ -94,7 +98,7 @@ iframe {
     z-index: 9;
 }
 
-/* STREAMLABS CHAT */
+/* YOUTUBE CHAT */
 .yt-chat {
     position: absolute;
     top: 320px;
@@ -102,81 +106,62 @@ iframe {
     width: 270px;
     height: 220px;
     overflow: visible;
-    z-index: 11;
+    z-index: 7;
 }
 
 .yt-chat iframe {
-    top: 0;
-    left: 0;
     width: 300px;
     height: 260px;
     transform: scale(0.9);
     transform-origin: top left;
 }
-
-/* CARTEL */
-.cartel {
-    top: 920px;
-    left: 50%;
-    width: 800px;
-    height: 300px;
-    transform: translateX(-50%);
-    z-index: 10;
-}
 </style>
 </head>
 
 <body>
+
 <div class="canvas">
 
-    <!-- ALERTAS CHOLOTUBBIE -->
+    <!-- ALERTAS -->
     <iframe class="alertas"
-        src="https://mibotcholo.local:8765/alerta"
-        title="Alertas CholoTubbie">
+        src="http://mibotcholo.local:8765/alerta">
     </iframe>
 
     <!-- CHAT TIKTOK -->
     <div class="chattiktok">
         <iframe
-            src="https://mibotcholo.local:8765/chat"
-            title="Chat TikTok">
+            src="http://mibotcholo.local:8765/chat">
         </iframe>
     </div>
 
     <!-- TOPS -->
     <iframe class="tops"
-        src="https://mibotcholo.local:8765/tops"
-        title="Tops">
+        src="http://mibotcholo.local:8765/tops">
     </iframe>
 
     <!-- TEMPORIZADOR -->
     <iframe class="temporizador"
-        src=""
-        title="Temporizador">
+        src="">
     </iframe>
 
     <!-- CARTEL -->
     <iframe class="cartel"
-        src="https://mibotcholo.local:8765/templo/cartel"
-        title="Cartel">
+        src="http://mibotcholo.local:8765/templo/cartel">
     </iframe>
 
-    <!-- STREAMLABS ALERT BOX -->
+    <!-- STREAMLABS EVENTS -->
     <iframe class="yt-events"
-        src="https://streamlabs.com/alert-box/v3/DDE91FC3A4933789200B748CF697FA24AC208CC50458DAD18CA90CFF84421A650438A82C24978359D012AAECBBF5A545A56A031B2187F3306BA91B9F15214A56AF12B902C907DAE8CABC2A7C1ADF689F2E873975BAF341B79960D6A8598C4555C5A4E8FFA77DC8CBAC3B4D52BEB0EE419274B92485800559009B9FAC04"
-        title="Streamlabs Alertas"
-        allow="autoplay">
+        src="https://streamlabs.com/alert-box/v3/DDE91FC3A4933789200B748CF697FA24AC208CC50458DAD18CA90CFF84421A650438A82C24978359D012AAECBBF5A545A56A031B2187F3306BA91B9F15214A56AF12B902C907DAE8CABC2A7C1ADF689F2E873975BAF341B79960D6A8598C4555C5A4E8FFA77DC8CBAC3B4D52BEB0EE419274B92485800559009B9FAC04">
     </iframe>
 
     <!-- STREAMLABS CHAT -->
     <div class="yt-chat">
         <iframe
-            src="https://streamlabs.com/widgets/chat-box/v1/DDE91FC3A4933789200B748CF697FA24AC208CC50458DAD18CA90CFF84421A650438A82C24978359D012AAECBBF5A545A56A031B2187F3306BA91B9F15214A56AF12B902C907DAE8CABC2A7C1ADF689F2E873975BAF341B79960D6A8598C4555C5A4E8FFA77DC8CBAC3B4D52BEB0EE419274B92485800559009B9FAC04"
-            title="Streamlabs Chat"
-            allow="autoplay">
+            src="https://streamlabs.com/widgets/chat-box/v1/DDE91FC3A4933789200B748CF697FA24AC208CC50458DAD18CA90CFF84421A650438A82C24978359D012AAECBBF5A545A56A031B2187F3306BA91B9F15214A56AF12B902C907DAE8CABC2A7C1ADF689F2E873975BAF341B79960D6A8598C4555C5A4E8FFA77DC8CBAC3B4D52BEB0EE419274B92485800559009B9FAC04">
         </iframe>
     </div>
 
 </div>
+
 </body>
 </html>
