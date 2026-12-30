@@ -2,17 +2,22 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Overlay TikTok Mekirs</title>
 
 <style>
+* {
+    box-sizing: border-box;
+}
+
 html, body {
     margin: 0;
     padding: 0;
     width: 480px;
     height: 852px;
-    background: transparent;
     overflow: hidden;
+    background: transparent !important;
 }
 
 .canvas {
@@ -25,8 +30,9 @@ html, body {
 
 iframe {
     position: absolute;
-    border: none;
+    border: 0;
     background: transparent;
+    color-scheme: light;
 }
 
 /* CHAT TIKTOK */
@@ -68,7 +74,7 @@ iframe {
     transform: scale(0.85);
 }
 
-/* ALERTAS */
+/* ALERTAS CHOLOTUBBIE */
 .alertas {
     top: 400px;
     left: 50%;
@@ -78,17 +84,7 @@ iframe {
     z-index: 5;
 }
 
-/* CARTEL */
-.cartel {
-    top: 920px;
-    left: 50%;
-    transform: translateX(-50%);
-    width: 800px;
-    height: 300px;
-    z-index: 10;
-}
-
-/* YOUTUBE EVENTS */
+/* STREAMLABS ALERT BOX */
 .yt-events {
     top: 400px;
     left: 50%;
@@ -98,7 +94,7 @@ iframe {
     z-index: 9;
 }
 
-/* YOUTUBE CHAT */
+/* STREAMLABS CHAT */
 .yt-chat {
     position: absolute;
     top: 320px;
@@ -106,62 +102,81 @@ iframe {
     width: 270px;
     height: 220px;
     overflow: visible;
-    z-index: 7;
+    z-index: 11;
 }
 
 .yt-chat iframe {
+    top: 0;
+    left: 0;
     width: 300px;
     height: 260px;
     transform: scale(0.9);
     transform-origin: top left;
 }
+
+/* CARTEL */
+.cartel {
+    top: 920px;
+    left: 50%;
+    width: 800px;
+    height: 300px;
+    transform: translateX(-50%);
+    z-index: 10;
+}
 </style>
 </head>
 
 <body>
-
 <div class="canvas">
 
-    <!-- ALERTAS -->
+    <!-- ALERTAS CHOLOTUBBIE -->
     <iframe class="alertas"
-        src="http://mibotcholo.local:8765/alerta">
+        src="https://mibotcholo.local:8765/alerta"
+        title="Alertas CholoTubbie">
     </iframe>
 
     <!-- CHAT TIKTOK -->
     <div class="chattiktok">
         <iframe
-            src="http://mibotcholo.local:8765/chat">
+            src="https://mibotcholo.local:8765/chat"
+            title="Chat TikTok">
         </iframe>
     </div>
 
     <!-- TOPS -->
     <iframe class="tops"
-        src="http://mibotcholo.local:8765/tops">
+        src="https://mibotcholo.local:8765/tops"
+        title="Tops">
     </iframe>
 
     <!-- TEMPORIZADOR -->
     <iframe class="temporizador"
-        src="">
+        src=""
+        title="Temporizador">
     </iframe>
 
     <!-- CARTEL -->
     <iframe class="cartel"
-        src="http://mibotcholo.local:8765/templo/cartel">
+        src="https://mibotcholo.local:8765/templo/cartel"
+        title="Cartel">
     </iframe>
 
-    <!-- STREAMLABS EVENTS -->
+    <!-- STREAMLABS ALERT BOX -->
     <iframe class="yt-events"
-        src="https://streamlabs.com/alert-box/v3/DDE91FC3A4933789200B748CF697FA24AC208CC50458DAD18CA90CFF84421A650438A82C24978359D012AAECBBF5A545A56A031B2187F3306BA91B9F15214A56AF12B902C907DAE8CABC2A7C1ADF689F2E873975BAF341B79960D6A8598C4555C5A4E8FFA77DC8CBAC3B4D52BEB0EE419274B92485800559009B9FAC04">
+        src="https://streamlabs.com/alert-box/v3/DDE91FC3A4933789200B748CF697FA24AC208CC50458DAD18CA90CFF84421A650438A82C24978359D012AAECBBF5A545A56A031B2187F3306BA91B9F15214A56AF12B902C907DAE8CABC2A7C1ADF689F2E873975BAF341B79960D6A8598C4555C5A4E8FFA77DC8CBAC3B4D52BEB0EE419274B92485800559009B9FAC04"
+        title="Streamlabs Alertas"
+        allow="autoplay">
     </iframe>
 
     <!-- STREAMLABS CHAT -->
     <div class="yt-chat">
         <iframe
-            src="https://streamlabs.com/widgets/chat-box/v1/DDE91FC3A4933789200B748CF697FA24AC208CC50458DAD18CA90CFF84421A650438A82C24978359D012AAECBBF5A545A56A031B2187F3306BA91B9F15214A56AF12B902C907DAE8CABC2A7C1ADF689F2E873975BAF341B79960D6A8598C4555C5A4E8FFA77DC8CBAC3B4D52BEB0EE419274B92485800559009B9FAC04">
+            src="https://streamlabs.com/widgets/chat-box/v1/DDE91FC3A4933789200B748CF697FA24AC208CC50458DAD18CA90CFF84421A650438A82C24978359D012AAECBBF5A545A56A031B2187F3306BA91B9F15214A56AF12B902C907DAE8CABC2A7C1ADF689F2E873975BAF341B79960D6A8598C4555C5A4E8FFA77DC8CBAC3B4D52BEB0EE419274B92485800559009B9FAC04"
+            title="Streamlabs Chat"
+            allow="autoplay">
         </iframe>
     </div>
 
 </div>
-
 </body>
 </html>
